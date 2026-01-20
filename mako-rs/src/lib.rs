@@ -5,7 +5,7 @@
 
 mod core;
 
-pub use core::{Graph, GraphNode, Op, OpList, PartialFrontier};
+pub use core::{Graph, GraphNode, Op, OpList};
 
 // Re-export helper functions for tests
 pub use core::{getOpList, getOpListbyVec, oplist_to_string, IntoOp, TestOp};
